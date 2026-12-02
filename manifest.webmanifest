@@ -1,0 +1,18 @@
+{
+  "name": "TesteXCIPTV — Teste IPTV XCIPTV",
+  "short_name": "TesteXCIPTV",
+  "description": "Teste IPTV no XCIPTV grátis: ative pelo WhatsApp, configure o XCIPTV Player na TV, celular ou TV Box e avalie canais, filmes e futebol em 4K.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2e1065",
+  "theme_color": "#2e1065",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
