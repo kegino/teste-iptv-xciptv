@@ -54,7 +54,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "layers",
       "title": "Integração Xtream Codes",
-      "desc": "Basta informar servidor, usuário e senha no XCIPTV — sem precisar editar arquivos M3U pesados."
+      "desc": "Basta informar servidor, usuário e senha no XCIPTV, sem precisar editar arquivos M3U pesados."
     },
     {
       "icon": "tv",
@@ -109,7 +109,7 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Planos para XCIPTV",
   "plansTitle": "Assine após testar no seu XCIPTV",
-  "plansDescription": "Mantenha a mesma lista configurada após o teste — você só renova o acesso sem perder seus favoritos.",
+  "plansDescription": "Mantenha a mesma lista configurada após o teste, você só renova o acesso sem perder seus favoritos.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
