@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/como-configurar-xciptv-player.webp";
+import imgPost1 from "@/assets/blog/xciptv-epg-guia-programacao.webp";
+import imgPost2 from "@/assets/blog/xciptv-erros-comuns.webp";
+import imgPost3 from "@/assets/blog/xciptv-favoritos-gravacao.webp";
+import imgPost4 from "@/assets/blog/xciptv-na-smart-tv.webp";
+import imgPost5 from "@/assets/blog/xciptv-no-celular.webp";
+import imgPost6 from "@/assets/blog/xciptv-no-computador.webp";
+import imgPost7 from "@/assets/blog/xciptv-teste-na-tv-box.webp";
+import imgPost8 from "@/assets/blog/xciptv-travando-como-resolver.webp";
+import imgPost9 from "@/assets/blog/xciptv-vs-smarters-comparativo.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgAppsIptv,
+  "image": imgPost0,
   "slug": "como-configurar-xciptv-player",
   "title": "Como configurar o XCIPTV Player passo a passo",
   "seoTitle": "Como configurar o XCIPTV Player passo a passo | Blog XCIPTV Teste",
@@ -90,7 +89,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost1,
   "slug": "xciptv-epg-guia-programacao",
   "title": "EPG no XCIPTV: como ativar o guia de programação",
   "seoTitle": "EPG no XCIPTV: como ativar o guia de programação | Blog XCIPTV Teste",
@@ -172,7 +171,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost2,
   "slug": "xciptv-erros-comuns",
   "title": "XCIPTV: erros comuns e como resolver",
   "seoTitle": "XCIPTV: erros comuns e como resolver | Blog XCIPTV Teste",
@@ -263,7 +262,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost3,
   "slug": "xciptv-favoritos-gravacao",
   "title": "Favoritos e gravação no XCIPTV",
   "seoTitle": "Favoritos e gravação no XCIPTV | Blog XCIPTV Teste",
@@ -344,7 +343,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost4,
   "slug": "xciptv-na-smart-tv",
   "title": "XCIPTV na Smart TV: como instalar e configurar",
   "seoTitle": "XCIPTV na Smart TV: como instalar e configurar | Blog XCIPTV Teste",
@@ -416,7 +415,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost5,
   "slug": "xciptv-no-celular",
   "title": "XCIPTV no celular: teste IPTV no Android e iPhone",
   "seoTitle": "XCIPTV no celular: teste IPTV no Android e iPhone | Blog XCIPTV Teste",
@@ -507,7 +506,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost6,
   "slug": "xciptv-no-computador",
   "title": "XCIPTV no computador: como testar IPTV no PC",
   "seoTitle": "XCIPTV no computador: como testar IPTV no PC | Blog XCIPTV Teste",
@@ -586,7 +585,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost7,
   "slug": "xciptv-teste-na-tv-box",
   "title": "Teste XCIPTV na TV Box e Fire Stick",
   "seoTitle": "Teste XCIPTV na TV Box e Fire Stick | Blog XCIPTV Teste",
@@ -665,7 +664,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost8,
   "slug": "xciptv-travando-como-resolver",
   "title": "XCIPTV travando no teste? Como resolver",
   "seoTitle": "XCIPTV travando no teste? Como resolver | Blog XCIPTV Teste",
@@ -752,7 +751,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost9,
   "slug": "xciptv-vs-smarters-comparativo",
   "title": "XCIPTV vs Smarters: comparativo completo",
   "seoTitle": "XCIPTV vs Smarters: comparativo completo | Blog XCIPTV Teste",
