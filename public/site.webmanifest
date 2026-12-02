@@ -1,0 +1,27 @@
+{
+  "name": "XCIPTV Teste",
+  "short_name": "XCIPTVTeste",
+  "description": "Teste IPTV no XCIPTV Player com Xtream Codes e EPG completo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d091c",
+  "theme_color": "#0d091c",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
